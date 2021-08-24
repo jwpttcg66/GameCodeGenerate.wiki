@@ -16,6 +16,6 @@ Welcome to the GameCodeGenerate wiki!
     application.properties
 
 # xlsx生成相关参数
-    https://github.com/jwpttcg66/GameCodeGenerate/wiki/xmls%E7%94%9F%E6%88%90%E7%94%A8%E6%B3%95
+   https://github.com/jwpttcg66/GameCodeGenerate/wiki/xmls-generate
 # sql生成相关参数
 # xml生成相关参数
