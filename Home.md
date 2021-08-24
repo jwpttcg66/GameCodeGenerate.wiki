@@ -14,3 +14,7 @@ Welcome to the GameCodeGenerate wiki!
     generateXmlJsonAndJavaPo xlm格式文件生成json和java
 # 启动配置文件
     application.properties
+
+# xlsx用法
+# sql用法
+# xml用法
