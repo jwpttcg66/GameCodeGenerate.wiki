@@ -15,6 +15,7 @@ Welcome to the GameCodeGenerate wiki!
 # 启动配置文件
     application.properties
 
-# xlsx用法
-# sql用法
-# xml用法
+# xlsx生成相关参数
+    https://github.com/jwpttcg66/GameCodeGenerate/wiki/xmls%E7%94%9F%E6%88%90%E7%94%A8%E6%B3%95
+# sql生成相关参数
+# xml生成相关参数
