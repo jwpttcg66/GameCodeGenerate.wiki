@@ -18,4 +18,5 @@ Welcome to the GameCodeGenerate wiki!
 # xlsx生成相关参数
    https://github.com/jwpttcg66/GameCodeGenerate/wiki/xmls-generate
 # sql生成相关参数
+   https://github.com/jwpttcg66/GameCodeGenerate/wiki/sql-generate
 # xml生成相关参数
